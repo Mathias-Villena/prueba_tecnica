@@ -1,0 +1,75 @@
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cuenta Bloqueada</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: #f0f0f0;
+            font-family: 'Segoe UI', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .topbar {
+            background-color: #8B0000;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding: 0 20px;
+        }
+        .topbar .help-icon { color: white; font-size: 1.3rem; }
+        .card-bloqueada {
+            background: white;
+            border-radius: 8px;
+            padding: 40px 35px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 420px;
+            text-align: center;
+        }
+        .footer-bar {
+            background-color: #555;
+            color: white;
+            padding: 10px 20px;
+            margin-top: auto;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="topbar">
+        <span class="help-icon"><i class="fas fa-question"></i></span>
+    </div>
+
+    <div class="flex-grow-1 d-flex align-items-center justify-content-center">
+        <div class="card-bloqueada">
+            <i class="fas fa-user-lock fa-4x text-primary mb-3"></i>
+            <h5 class="fw-bold">Cuenta bloqueada<br>temporalmente</h5>
+            <p class="text-muted mt-3" style="font-size:0.9rem;">
+                Has excedido el número máximo de intentos fallidos (5).
+                Por seguridad, tu cuenta ha sido bloqueada durante
+                <strong>10 minutos</strong>. Intenta nuevamente más tarde.
+            </p>
+            <a href="/Account/Login" class="btn btn-primary mt-3">Volver al inicio</a>
+        </div>
+    </div>
+
+    <div class="footer-bar">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Escudo_del_Per%C3%BA.svg" height="35" alt="Peru" />
+        <div style="font-size:0.75rem;">
+            <strong>PERÚ</strong> Presidencia del Consejo de Ministros
+        </div>
+        <div style="font-size:0.75rem;">Centro Nacional de Planeamiento Estratégico</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,101 @@
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Activación de cuenta</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: #f0f0f0;
+            font-family: 'Segoe UI', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .topbar {
+            background-color: #8B0000;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding: 0 20px;
+        }
+        .topbar .help-icon { color: white; font-size: 1.3rem; }
+        .card-welcome {
+            background: white;
+            border-radius: 8px;
+            padding: 40px 35px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 420px;
+            text-align: center;
+        }
+        .icon-rocket {
+            background: #fde8e8;
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+        .btn-iniciar {
+            background-color: #1a56a0;
+            color: white;
+            width: 100%;
+            padding: 12px;
+            border-radius: 6px;
+            font-size: 1rem;
+            border: none;
+            margin-top: 20px;
+            display: block;
+            text-decoration: none;
+            text-align: center;
+        }
+        .btn-iniciar:hover {
+            background-color: #154a8a;
+            color: white;
+        }
+        .footer-bar {
+            background-color: #555;
+            color: white;
+            padding: 10px 20px;
+            margin-top: auto;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="topbar">
+        <span class="help-icon"><i class="fas fa-question"></i></span>
+    </div>
+
+    <div class="flex-grow-1 d-flex align-items-center justify-content-center">
+        <div class="card-welcome">
+            <div class="icon-rocket">
+                <i class="fas fa-rocket fa-2x" style="color:#e05555;"></i>
+            </div>
+            <h4 class="fw-bold">¡Bienvenida, July!</h4>
+            <p class="text-muted mt-3">Su cuenta en el aplicativo X está activada.</p>
+            <p class="text-muted">Ya puede iniciar sesión.</p>
+            <a href="/Account/Login" class="btn-iniciar">Iniciar sesión</a>
+        </div>
+    </div>
+
+    <div class="footer-bar">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Escudo_del_Per%C3%BA.svg" height="35" alt="Peru" />
+        <div style="font-size:0.75rem;">
+            <strong>PERÚ</strong> Presidencia del Consejo de Ministros
+        </div>
+        <div style="font-size:0.75rem;">Centro Nacional de Planeamiento Estratégico</div>
+    </div>
+</body>
+</html>
